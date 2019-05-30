@@ -1,0 +1,3 @@
+- overwrite line numbers and action panel settings in code block
+- action panel: open code in a new window
+- action panel: about
